@@ -1,0 +1,87 @@
+{
+  "readingId": "descriptive-statistics-reading1",
+  "title": "The Loudest Number in the Room — Descriptive Statistics & Reading Distributions",
+  "timestamp": "2026-12-03T18:11:19.994Z",
+  "persona": {
+    "name": "Cosmic Owl",
+    "emoji": "🦉"
+  },
+  "responses": {
+    "teachback": "the distance from the mean or average, either a population average or a sample average."
+  },
+  "done": [
+    "act-flip-vocab",
+    "q-recall-total",
+    "q-recall-middle",
+    "q-center",
+    "q-typical",
+    "q-flag",
+    "q-median-typed",
+    "q-ai",
+    "act-drag-sort",
+    "q-summary",
+    "resp-teachback"
+  ],
+  "score": {
+    "earned": 10.5,
+    "possible": 11,
+    "pct": 95.5
+  },
+  "scoreDetail": {
+    "q-recall-total": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-middle": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-center": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-typical": {
+      "earned": 0.5,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-flag": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-median-typed": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-ai": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "act-drag-sort": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    },
+    "q-summary": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-teachback": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
