@@ -1,0 +1,92 @@
+{
+  "readingId": "pandas-inspect-filter-reading1",
+  "title": "Look Before You Filter — pandas Inspect & Filter in a Notebook",
+  "timestamp": "2026-12-03T18:15:22.311Z",
+  "persona": {
+    "name": "Cosmic Owl",
+    "emoji": "🦉"
+  },
+  "responses": {
+    "qar": ""
+  },
+  "done": [
+    "act-flip-vocab",
+    "q-recall-print",
+    "q-recall-center",
+    "q-shape",
+    "q-dtype",
+    "q-order",
+    "q-dup",
+    "q-amp",
+    "q-parens",
+    "q-selectall",
+    "q-summary"
+  ],
+  "score": {
+    "earned": 10.5,
+    "possible": 12,
+    "pct": 87.5
+  },
+  "scoreDetail": {
+    "q-recall-print": {
+      "earned": 0.5,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-recall-center": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-shape": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-order": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-dtype": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-dup": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-amp": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-parens": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-selectall": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "q-summary": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "quiz"
+    },
+    "resp-qar": {
+      "earned": 0,
+      "possible": 1,
+      "kind": "response"
+    },
+    "act-flip-vocab": {
+      "earned": 1,
+      "possible": 1,
+      "kind": "activity"
+    }
+  }
+}
